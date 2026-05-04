@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<!-- Grundstruktur einer HTML5-Seite -->
+
+<html lang="de">
+<!-- Sprache der Webseite -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Zeichencodierung (für Umlaute wichtig) -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Sorgt dafür, dass die Seite auf Handys richtig skaliert -->
+
+    <title>Gym10 Augsburg</title>
+    <!-- Titel im Browser-Tab -->
+
+    <style>
+        /* ===== ALLGEMEINE SEITENFORMATIERUNG ===== */
+        body {
+            margin: 0; /* entfernt Standard-Abstand */
+            font-family: Arial, sans-serif; /* Schriftart */
+            background-color: #080808; /* Hintergrundfarbe */
+            color: #f5f0e8; /* Textfarbe */
+        }
+
+        /* ===== NAVIGATION OBEN ===== */
+        nav {
+            background-color: #111;
+            padding: 20px;
+            text-align: center; /* Menü mittig */
+        }
+
+        nav a {
+            color: #f5f0e8;
+            text-decoration: none; /* entfernt Unterstrich */
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        /* Hover-Effekt beim Drüberfahren */
+        nav a:hover {
+            color: #e8ff00;
+        }
+
+        /* ===== HEADER (Startbereich mit Bild) ===== */
+        header {
+            /* Hintergrundbild + dunkler Overlay */
+            background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+            url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80");
+
+            background-size: cover; /* Bild passt sich an */
+            background-position: center; /* zentriert */
+            text-align: center;
+            padding: 120px 20px; /* Abstand innen */
+        }
+
+        header h1 {
+            font-size: 60px;
+            color: #e8ff00;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 22px;
+        }
+
+        /* ===== SEKTIONEN ===== */
+        section {
+            padding: 60px 10%;
+        }
+
+        h2 {
+            color: #e8ff00;
+            font-size: 36px;
+        }
+
+        /* Box für wichtige Infos */
+        .box {
+            background-color: #1a1a1a;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+
+        /* ===== KARTEN (Tarife & Übungen) ===== */
+        .karten {
+            display: flex; /* Elemente nebeneinander */
+            gap: 25px;
+            flex-wrap: wrap; /* Zeilenumbruch */
+        }
+
+        .karte {
+            background-color: #1a1a1a;
+            width: 300px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .karte img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover; /* Bild zuschneiden */
+        }
+
+        .karte-text {
+            padding: 20px;
+        }
+
+        /* Preis hervorheben */
+        .preis {
+            color: #e8ff00;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Listen */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* ===== TABELLE ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #1a1a1a;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 14px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e8ff00;
+            color: black;
+        }
+
+        /* ===== FORMULARE ===== */
+        form {
+            background-color: #1a1a1a;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 600px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            box-sizing: border-box;
+            border: none;
+            border-radius: 6px;
+        }
+
+        /* Button */
+        input[type="submit"] {
+            background-color: #e8ff00;
+            color: black;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <!-- Links springen zu den jeweiligen Bereichen -->
+    <a href="#studio">Studio</a>
+    <a href="#abos">Tarife</a>
+    <a href="#uebungen">Training</a>
+    <a href="#plan">Trainingsplan</a>
+    <a href="#anmeldung">Anmeldung</a>
+    <a href="#kontakt">Kontakt</a>
+</nav>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <h1>Gym10 Augsburg</h1>
+    <p>Trainiere flexibel, günstig und modern in deinem Fitnessstudio in Augsburg</p>
+</header>
+
+<!-- ===== STUDIO INFO ===== -->
+<section id="studio">
+    <h2>Gym10 Augsburg</h2>
+
+    <!-- Beschreibung des Studios -->
+    <p>
+        Bei Gym10 Augsburg findest du alles, was du für dein Training brauchst:
+        moderne Geräte, flexible Tarife und Trainingsmöglichkeiten für jedes Ziel.
+    </p>
+
+    <!-- Box mit Infos -->
+    <div class="box">
+        <p><b>Training:</b> Krafttraining, Cardio und funktionelles Training</p>
+        <p><b>Zielgruppe:</b> Anfänger und Fortgeschrittene</p>
+        <p><b>Vorteile:</b> günstige Preise und einfache Anmeldung</p>
+    </div>
+</section>
+
+<!-- ===== TARIFE ===== -->
+<section id="abos">
+    <h2>Tarife & Mitgliedschaften</h2>
+
+    <div class="karten">
+        <!-- Jede Karte ist ein Tarif -->
+
+        <div class="karte">
+            <div class="karte-text">
+                <h3>FIX24</h3>
+                <p class="preis">14,90 € / Monat</p>
+                <p><b>Laufzeit:</b> 24 Monate</p>
+                <ul>
+                    <li>Trainingsplan</li>
+                    <li>Trainereinweisung</li>
+                    <li>WLAN</li>
+                    <li>Günstigster Tarif</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="karte">
+            <div class="karte-text">
+                <h3>FIX12</h3>
+                <p class="preis">19,90 € / Monat</p>
+                <p><b>Laufzeit:</b> 12 Monate</p>
+                <ul>
+                    <li>Trainingsplan</li>
+                    <li>Trainereinweisung</li>
+                    <li>WLAN</li>
+                    <li>Flexible Laufzeit</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="karte">
+            <div class="karte-text">
+                <h3>SUPERFLEX</h3>
+                <p class="preis">24,90 € / Monat</p>
+                <p><b>Monatlich kündbar</b></p>
+                <ul>
+                    <li>Maximale Flexibilität</li>
+                    <li>Jederzeit kündbar</li>
+                    <li>Trainingsplan</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="karte">
+            <div class="karte-text">
+                <h3>Tagesticket</h3>
+                <p class="preis">9,90 € einmalig</p>
+                <p>24 Stunden trainieren</p>
+            </div>
+        </div>
+
+        <div class="karte">
+            <div class="karte-text">
+                <h3>Probetraining</h3>
+                <p class="preis">Kostenlos</p>
+                <p>Einmalig unverbindlich trainieren</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== TRAININGSBEREICHE ===== -->
+<section id="uebungen">
+    <h2>Trainingsbereiche</h2>
+
+    <div class="karten">
+        <!-- Jede Karte ist ein Trainingsbereich -->
+
+        <div class="karte">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600&q=80">
+            <div class="karte-text">
+                <h3>Beine</h3>
+                <p>Kniebeugen und Beinpresse</p>
+            </div>
+        </div>
+
+        <div class="karte">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80">
+            <div class="karte-text">
+                <h3>Brust</h3>
+                <p>Bankdrücken und Hanteltraining</p>
+            </div>
+        </div>
+
+        <div class="karte">
+            <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=600&q=80">
+            <div class="karte-text">
+                <h3>Rücken</h3>
+                <p>Latzug und Rudern</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TRAININGSPLAN ===== -->
+<section id="plan">
+    <h2>Trainingsplan</h2>
+
+    <table>
+        <!-- Tabelle für Trainingsplan -->
+        <tr>
+            <th>Tag</th>
+            <th>Training</th>
+        </tr>
+        <tr>
+            <td>Montag</td>
+            <td>Brust & Trizeps</td>
+        </tr>
+        <tr>
+            <td>Mittwoch</td>
+            <td>Rücken & Bizeps</td>
+        </tr>
+        <tr>
+            <td>Freitag</td>
+            <td>Beine & Bauch</td>
+        </tr>
+    </table>
+</section>
+
+<!-- ===== ANMELDUNG ===== -->
+<section id="anmeldung">
+    <h2>Anmeldung</h2>
+
+    <!-- Formular zur Anmeldung -->
+    <form>
+        <label>Vorname</label>
+        <input type="text">
+
+        <label>Nachname</label>
+        <input type="text">
+
+        <label>E-Mail</label>
+        <input type="email">
+
+        <label>Tarif</label>
+        <select>
+            <option>FIX24</option>
+            <option>FIX12</option>
+            <option>SUPERFLEX</option>
+        </select>
+
+        <input type="submit" value="Anmelden">
+    </form>
+</section>
+
+<!-- ===== KONTAKT ===== -->
+<section id="kontakt">
+    <h2>Kontakt</h2>
+
+    <!-- Kontaktformular -->
+    <form>
+        <label>Name</label>
+        <input type="text">
+
+        <label>E-Mail</label>
+        <input type="email">
+
+        <label>Nachricht</label>
+        <textarea></textarea>
+
+        <input type="submit" value="Senden">
+    </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Gym10 Augsburg</p>
+</footer>
+
+</body>
+</html>
